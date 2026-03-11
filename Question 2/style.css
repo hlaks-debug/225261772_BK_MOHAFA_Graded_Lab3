@@ -1,0 +1,16 @@
+body{
+    font-family: Arial;
+}
+
+li{
+    padding: 5px;
+}
+
+.removed{
+    color:red;
+    font-weight: bold;
+}
+
+.count{
+    color: green;
+}
